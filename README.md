@@ -64,6 +64,7 @@ An interactive Power BI dashboard was developed to visualize customer shopping b
 
 **Dashboard file:** customer_behavior_dashboard.pbix
 
+dashboard_preview.png
 
 ## Repository Contents
 
